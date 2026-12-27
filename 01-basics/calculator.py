@@ -9,6 +9,10 @@ def calculator(a,op,b):
         if b == 0:
             return "division by zero not allowed"
         return a / b
+    elif op == "%":
+        return a % b
+    elif op == "**":
+        return a ** b
     else:
         return "Invalid operator"
 def get_number(prompt):
